@@ -1,0 +1,31 @@
+PROJECT TITLE:
+Python Web Scraper - Book Quotes Data Extraction
+
+PROJECT DESCRIPTION:
+A professional Python web scraping solution that demonstrates clean code architecture, error handling, and automated data extraction capabilities.
+
+This project showcases my ability to:
+• Build robust web scrapers using Python (requests + BeautifulSoup)
+• Implement proper error handling for network reliability
+• Structure code using object-oriented design principles
+• Export data to clean, structured CSV format
+• Follow best practices (rate limiting, user agents, documentation)
+
+The scraper extracts literary quotes with author attribution and topic tags from a multi-page website, demonstrating skills directly applicable to:
+- Market research data collection
+- Price monitoring and comparison
+- Content aggregation
+- Competitive analysis
+- Lead generation
+
+The code is fully documented with type hints, docstrings, and clear comments. Includes both the Python script and sample output data.
+
+SKILLS DEMONSTRATED:
+- Python 3
+- Web scraping (BeautifulSoup, requests)
+- Data processing and CSV export
+- Object-oriented programming
+- Error handling and logging
+- Code documentation
+
+This same approach can be customized for any web scraping need - product catalogs, job listings, real estate data, news aggregation, and more.
